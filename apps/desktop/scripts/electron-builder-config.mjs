@@ -271,7 +271,8 @@ export function createElectronBuilderConfig(
       executableArgs: [],
       icon: fileURLToPath(new URL('../resources/icon-windows.png', import.meta.url)),
       category: 'Development',
-      target: ['AppImage'],
+      maintainer: 'gscstart <gscstart@users.noreply.github.com>',
+      target: ['AppImage', 'deb'],
     },
     nsis: {
       uninstallDisplayName: '${productName}',
