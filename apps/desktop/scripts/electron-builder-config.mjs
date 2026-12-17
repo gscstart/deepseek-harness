@@ -269,7 +269,8 @@ export function createElectronBuilderConfig(
     linux: {
       executableName: 'deepseek-harness',
       executableArgs: [],
-      icon: fileURLToPath(new URL('../resources/icon-windows.png', import.meta.url)),
+      // GTK ignores the 1024px-only icon, so the set also ships the standard sizes the desktop looks up.
+      icon: fileURLToPath(new URL('../resources/icons-linux', import.meta.url)),
       category: 'Development',
       maintainer: 'gscstart <gscstart@users.noreply.github.com>',
       target: ['AppImage', 'deb'],
